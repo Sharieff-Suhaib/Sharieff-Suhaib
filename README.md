@@ -4,9 +4,9 @@
 
 ### Crafting Scalable Web Apps • Engineering Reliable Backends • Exploring ML Systems
 
-💼 Full-Stack Developer  
-☕ Java & Spring Boot Enthusiast  
-🧠 Machine Learning Explorer  
+Full-Stack Developer  
+Java & Spring Boot 
+ML, DL
 
 [![Gmail](https://img.shields.io/badge/Email-suhaibsharieff05%40gmail.com-red?style=for-the-badge&logo=gmail)](mailto:suhaibsharieff05@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Sharieff--Suhaib-black?style=for-the-badge&logo=github)](https://github.com/Sharieff-Suhaib)
@@ -14,7 +14,7 @@
 </div>
 
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <p align="center"> <img src="https://skillicons.dev/icons?i=java,python,js,ts,c,cpp,react,nextjs,tailwind,html,css,bootstrap,spring,nodejs,express,postgresql,mongodb,mysql,tensorflow,sklearn,git,linux,postman,docker" /> </p>
 ---
@@ -33,7 +33,7 @@
 
 ---
 
-## 🔥 Streak & Contributions
+##  Streak & Contributions
 
 <div align="center">
 
@@ -50,7 +50,7 @@
 
 <div align="center">
 
-### 💬 Open to: Projects · Internships · Collaboration · Hackathons  
-📩 *Reach out anytime — let's build something extraordinary.*
+###  Open to: Projects · Internships · Collaboration · Hackathons  
+ *Reach out anytime — let's build something extraordinary.*
 
 </div>
